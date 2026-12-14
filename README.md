@@ -4,7 +4,7 @@
 
 Connect Claude, ChatGPT, Gemini, Claude Code or Cursor to your SEO data in
 [Miraqo](https://miraqo.io) — rankings, technical audit, backlinks, competitors,
-Search Console and AI visibility — and query it in plain language from the chat
+Search Console and [AI visibility](https://miraqo.io/en/features/ai-visibility/) — and query it in plain language from the chat
 you already use.
 
 This is a **hosted, remote MCP server**. There is nothing to install and nothing
@@ -121,10 +121,10 @@ in your account settings.
 
 ## Links
 
-- [miraqo.io](https://miraqo.io)
-- [AI Connector guide](https://miraqo.io/help/connettore-ai-mcp/)
-- [Asking questions about your data](https://miraqo.io/help/chatta-con-i-tuoi-dati/)
-- [Pricing](https://miraqo.io/prezzi/)
+- [Miraqo AI connector (MCP)](https://miraqo.io/en/features/mcp-connector/)
+- [AI Connector guide](https://miraqo.io/en/help/connettore-ai-mcp/)
+- [Asking questions about your data](https://miraqo.io/en/help/chatta-con-i-tuoi-dati/)
+- [Pricing](https://miraqo.io/en/pricing/)
 
 Issues and questions about the connector are welcome here. For account or
 billing matters, write to supporto@miraqo.io.
