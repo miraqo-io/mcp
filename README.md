@@ -61,7 +61,7 @@ them individually.
 
 ## Tools
 
-26 tools. Start with `list_projects` to get the `project_id` the others take.
+36 tools. Start with `list_projects` to get the `project_id` the others take.
 
 ### Read — never consume plan quota
 
@@ -71,19 +71,29 @@ them individually.
 | `get_usage` | Month-to-date consumption against plan limits, including the MCP action cap |
 | `get_keywords` | Tracked keywords with latest position, URL and AI Overview presence |
 | `get_keyword_history` | Up to 365 days of position history for one keyword, with SERP features |
+| `get_youtube_rankings` | The project's YouTube channel in YouTube search for tracked keywords (top 20), with history |
 | `get_competitors` | Tracked competitors: average position and keyword-gap size |
 | `get_keyword_gap` | Keywords a competitor ranks for, with volume, difficulty and CPC |
 | `get_domain_analysis` | Cached competitive snapshot of any domain: authority, organic keywords, top pages |
 | `get_backlinks` | Latest backlink snapshot: new, lost, referring domains, anchors, spam score |
 | `get_audit_overview` | Score, pages crawled and what the latest audit produced |
 | `get_audit_issues` | Non-zero issue counters: 404s, titles, duplicates, security, sitemap |
+| `get_audit_issue_details` | The pages behind one issue, or "target ← linking page" for broken links and redirects |
 | `get_audit_pages` | Per-page status, title, word count, load/LCP/TTI and issue flags |
 | `get_audit_redirects` | Redirect chains with `linked_from` — the pages where the fix belongs |
 | `get_cwv_report` | Core Web Vitals: lab and field data, worst pages by LCP |
+| `get_indexing_status` | Which pages are in Google's index, from a nightly Search Console URL Inspection, with Google's reason |
+| `get_ai_content_checks` | Per-page citability checks for AI answers (text in the HTML, answer first, question headings, short paragraphs) |
 | `get_topical_architecture` | Topic clusters with their pillar pages, structural or AI-refined |
+| `get_topical_anomalies` | One anomaly type in detail: pages their pillar does not link, cross-cluster link loops and more |
 | `get_cluster_pages` | Pages in a cluster, ranked by inbound internal links |
+| `get_page_links` | A page's inbound and outbound content links, with anchor text, cluster and broken/nofollow flags |
+| `simulate_internal_link` | What-if: adds a link to the crawl graph and returns internal PageRank before and after. Saves nothing |
 | `find_pages` | Search crawled pages by URL or title substring |
 | `get_ai_visibility` | Whether AI assistants mention your brand and cite your URLs, with share of voice |
+| `get_ai_competitors` | Brand vs competitors per AI engine: mention share, prompts lost to a competitor, most cited sources |
+| `get_aio_impact` | Tracked keywords with an AI Overview, whether it cites your site, and traffic at risk |
+| `get_geo_audit` | How ChatGPT, Gemini and Perplexity describe your brand: associations, distortions, alternatives |
 | `get_gsc_performance` | Search Console by query or page, aggregated over 7/28/90-day windows |
 | `get_gsc_daily` | Day-by-day Search Console site totals — the series to date a drop against |
 
@@ -109,8 +119,13 @@ Reads are unmetered, so exploring your data costs nothing.
 ## REST API
 
 The same capabilities are available as a documented REST API under `/api/v1`,
-for integrations that are not MCP clients. The link is in the AI Connector card
-in your account settings.
+for integrations that are not MCP clients:
+
+- OpenAPI 3.1: https://app.miraqo.io/api/openapi.json
+- Documentation: https://app.miraqo.io/api/docs
+
+Authenticate with the Bearer token from the AI Connector card in your account
+settings.
 
 ## Notes
 
